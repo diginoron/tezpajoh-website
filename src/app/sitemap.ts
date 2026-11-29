@@ -36,7 +36,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/blog/ai-thesis-methods',
     '/blog/ai-phd-thesis-methods',
     '/blog/ai-phd-thesis',
-    '/blog/best-phd-thesis-institute'
+    '/blog/best-phd-thesis-institute',
+    '/blog/phd-proposal-guide'
   ];
 
   return routes.map((route) => ({
