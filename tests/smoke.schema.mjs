@@ -38,6 +38,7 @@ const EXPECTED_PAGES = [
   'blog/ai-phd-thesis.html',
   'blog/best-phd-thesis-institute.html',
   'blog/phd-proposal-guide.html',
+  'blog/innovative-thesis-topic-selection-2027.html',
 ];
 
 const SCHEMA_MARKER = 'application/ld+json';
